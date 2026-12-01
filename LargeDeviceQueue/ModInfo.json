@@ -1,0 +1,8 @@
+{
+    "Id": "LargeQueue",
+    "SteamWorkshop": false,
+    "Name": "Large Device Queue",
+    "Description": "Raises the disposal queue capacity of the Disassembler and Nutrient Extractor from 5 to 100.",
+    "ModVersion": "1.0.0",
+    "GameVersion": "0.15.0"
+}

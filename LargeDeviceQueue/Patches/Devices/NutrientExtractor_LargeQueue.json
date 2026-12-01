@@ -1,0 +1,13 @@
+{
+    "target": "Definitions/Objects/Devices/NutrientExtractor.json",
+    "operations": [
+        {
+            "op": "add",
+            "path": "/Components[Component=Disposer]/Properties/-",
+            "value": {
+                "Key": "MaxCapacity",
+                "Int": 100
+            }
+        }
+    ]
+}
