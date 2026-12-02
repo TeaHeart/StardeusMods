@@ -1,0 +1,12 @@
+{
+  "target": "Definitions/Objects/Devices/Morgue.json",
+  "operations": [
+    {
+      "op": "add",
+      "path": "/Components/-",
+      "value": {
+        "Component": "StorageUpgrade"
+      }
+    }
+  ]
+}

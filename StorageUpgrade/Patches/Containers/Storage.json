@@ -1,0 +1,12 @@
+{
+  "target": "Definitions/Objects/Devices/Storage.json",
+  "operations": [
+    {
+      "op": "add",
+      "path": "/Components/-",
+      "value": {
+        "Component": "StorageUpgrade"
+      }
+    }
+  ]
+}

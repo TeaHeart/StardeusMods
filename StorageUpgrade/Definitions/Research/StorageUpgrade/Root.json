@@ -1,0 +1,10 @@
+{
+    "Id": "Research/StorageUpgrade/Root",
+    "Tier": 0,
+    "IsAbstract": true,
+    "PreviewIcon": "Icons/Color/Haul",
+    "NameKey": "research.storageupgrade",
+    "Researchable": {
+        "IsTreeNode": true
+    }
+}

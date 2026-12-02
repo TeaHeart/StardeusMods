@@ -1,0 +1,30 @@
+{
+    "Id": "Research/StorageUpgrade/Capacity8",
+    "Tier": 4,
+    "IsAbstract": true,
+    "PreviewIcon": "Icons/Color/Haul",
+    "NameKey": "research.storageupgrade.capacity8",
+    "Researchable": {
+        "IsTreeNode": true,
+        "Prerequisites": [
+            "Research/StorageUpgrade/Capacity4"
+        ],
+        "DatoidCosts": [
+            {
+                "TypeId": "DatoidAlien",
+                "StackSize": 8
+            },
+            {
+                "TypeId": "DatoidNuclear",
+                "StackSize": 8
+            },
+            {
+                "TypeId": "DatoidQuantum",
+                "StackSize": 8
+            }
+        ],
+        "UnlockEffects": [
+            "StorageUpgrade8"
+        ]
+    }
+}

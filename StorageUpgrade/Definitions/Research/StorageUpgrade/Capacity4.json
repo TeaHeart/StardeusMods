@@ -1,0 +1,34 @@
+{
+    "Id": "Research/StorageUpgrade/Capacity4",
+    "Tier": 3,
+    "IsAbstract": true,
+    "PreviewIcon": "Icons/Color/Haul",
+    "NameKey": "research.storageupgrade.capacity4",
+    "Researchable": {
+        "IsTreeNode": true,
+        "Prerequisites": [
+            "Research/StorageUpgrade/Capacity2"
+        ],
+        "DatoidCosts": [
+            {
+                "TypeId": "DatoidSynthetic",
+                "StackSize": 4
+            },
+            {
+                "TypeId": "DatoidAlien",
+                "StackSize": 4
+            },
+            {
+                "TypeId": "DatoidTechHigh",
+                "StackSize": 4
+            },
+            {
+                "TypeId": "DatoidNuclear",
+                "StackSize": 4
+            }
+        ],
+        "UnlockEffects": [
+            "StorageUpgrade4"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "target": "Definitions/Objects/Furniture/WeaponsLocker.json",
+  "operations": [
+    {
+      "op": "add",
+      "path": "/Components/-",
+      "value": {
+        "Component": "StorageUpgrade"
+      }
+    }
+  ]
+}

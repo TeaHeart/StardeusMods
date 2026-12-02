@@ -1,0 +1,8 @@
+{
+    "Id": "StorageUpgrade",
+    "SteamWorkshop": false,
+    "Name": "Storage Upgrade",
+    "Description": "Adds a research tree that expands compatible storage containers up to 8x capacity.",
+    "ModVersion": "1.0.0",
+    "GameVersion": "0.15.0"
+}

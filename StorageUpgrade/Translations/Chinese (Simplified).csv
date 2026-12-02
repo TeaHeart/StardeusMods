@@ -1,0 +1,11 @@
+Key,Translation,Version,Comment (context for translators)
+research.storageupgrade,存储升级,,
+research.storageupgrade.capacity2,2 倍存储,,
+research.storageupgrade.capacity4,4 倍存储,,
+research.storageupgrade.capacity8,8 倍存储,,
+research.storageupgrade.capacity2.desc,将兼容容器的存储容量提升到 2 倍。,,
+research.storageupgrade.capacity4.desc,将兼容容器的存储容量提升到 4 倍。,,
+research.storageupgrade.capacity8.desc,将兼容容器的存储容量提升到 8 倍。,,
+research.storageupgrade.capacity2.unlock,存储容量 ×2,,
+research.storageupgrade.capacity4.unlock,存储容量 ×4,,
+research.storageupgrade.capacity8.unlock,存储容量 ×8,,

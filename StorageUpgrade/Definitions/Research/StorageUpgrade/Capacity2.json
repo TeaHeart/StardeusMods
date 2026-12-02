@@ -1,0 +1,34 @@
+{
+    "Id": "Research/StorageUpgrade/Capacity2",
+    "Tier": 2,
+    "IsAbstract": true,
+    "PreviewIcon": "Icons/Color/Haul",
+    "NameKey": "research.storageupgrade.capacity2",
+    "Researchable": {
+        "IsTreeNode": true,
+        "Prerequisites": [
+            "Research/StorageUpgrade/Root"
+        ],
+        "DatoidCosts": [
+            {
+                "TypeId": "DatoidBiotic",
+                "StackSize": 2
+            },
+            {
+                "TypeId": "DatoidPhyto",
+                "StackSize": 2
+            },
+            {
+                "TypeId": "DatoidSynthetic",
+                "StackSize": 2
+            },
+            {
+                "TypeId": "DatoidAlien",
+                "StackSize": 2
+            }
+        ],
+        "UnlockEffects": [
+            "StorageUpgrade2"
+        ]
+    }
+}

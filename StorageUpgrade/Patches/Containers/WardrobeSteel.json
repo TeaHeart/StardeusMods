@@ -1,0 +1,12 @@
+{
+  "target": "Definitions/Objects/Furniture/WardrobeSteel.json",
+  "operations": [
+    {
+      "op": "add",
+      "path": "/Components/-",
+      "value": {
+        "Component": "StorageUpgrade"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Key,Translation,Version,Comment (context for translators)
+research.storageupgrade,Storage Upgrade,,
+research.storageupgrade.capacity2,Double Storage,,
+research.storageupgrade.capacity4,Quadruple Storage,,
+research.storageupgrade.capacity8,Octuple Storage,,
+research.storageupgrade.capacity2.desc,Doubles the capacity of compatible containers.,,
+research.storageupgrade.capacity4.desc,Quadruples the capacity of compatible containers.,,
+research.storageupgrade.capacity8.desc,Multiplies the capacity of compatible containers by 8.,,
+research.storageupgrade.capacity2.unlock,Storage Capacity x2,,
+research.storageupgrade.capacity4.unlock,Storage Capacity x4,,
+research.storageupgrade.capacity8.unlock,Storage Capacity x8,,

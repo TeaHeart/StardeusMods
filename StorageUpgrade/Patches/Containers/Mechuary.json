@@ -1,0 +1,12 @@
+{
+  "target": "Definitions/Objects/Devices/Mechuary.json",
+  "operations": [
+    {
+      "op": "add",
+      "path": "/Components/-",
+      "value": {
+        "Component": "StorageUpgrade"
+      }
+    }
+  ]
+}
