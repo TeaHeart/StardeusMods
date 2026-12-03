@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ChineseSearchFix",
+            "request": "launch",
+            "preLaunchTask": "build dll",
+            "type": "clr",
+            "windows": {"type": "clr", "program": "D:/App/Stardeus/Stardeus.exe"},
+            "linux": {"type":"coreclr", "program": "~/.local/share/Steam/steamapps/common/Stardeus/Stardeus"},
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "internalConsoleOptions":"neverOpen",
+            "stopAtEntry": true
+        },
+        { // ignore
+            "name": ".NET Framework Attach",
+            "windows": {"type": "clr"},
+            "linux": {"type":"coreclr"},
+            "request": "attach",
+            "processId": "${command:pickProcess}",
+            "symbolOptions": {
+                "searchPaths": [
+                    ".vscode/obj/Debug/*"
+                ],
+                "searchMicrosoftSymbolServer": false,
+                "searchNuGetOrgSymbolServer": false
+            }
+        }
+    ]
+}

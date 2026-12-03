@@ -1,0 +1,4 @@
+Libraries/*.json
+
+.vscode/obj/
+obj/
