@@ -3,6 +3,6 @@
     "SteamWorkshop": false,
     "Name": "Chinese Search Fix",
     "Description": "中文搜索修复，使其能单字搜索匹配",
-    "ModVersion": "1.0.0",
+    "ModVersion": "1.0.1",
     "GameVersion": "0.15.0"
 }

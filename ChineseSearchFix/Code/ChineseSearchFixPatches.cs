@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Reflection.Emit;
 using System.Text.RegularExpressions;
 using Game.Systems.UIUX;
 using HarmonyLib;
@@ -42,6 +43,40 @@ namespace Game.Mods {
             BaseSearchAdapter.QueryAll(q, adapters);
             widget.LoadResults(adapters, queryChanged: true);
             return false;
+        }
+    }
+
+    // Patch 3: 建造面板实时过滤 — 允许单汉字通过 LoadFiltered 中的 text.Length <= 1 门槛
+    [HarmonyPatch(typeof(BuildMenuWidget), "LoadFiltered")]
+    internal static class BuildMenuLoadFilteredPatch {
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) {
+            var codes = new List<CodeInstruction>(instructions);
+            var getLength = AccessTools.PropertyGetter(typeof(string), "Length");
+            for (int i = 0; i < codes.Count - 2; i++) {
+                if (codes[i].Calls(getLength) && codes[i + 1].opcode == OpCodes.Ldc_I4_1) {
+                    // text.Length <= 1  →  text.Length <= 0：只拦截空字符串，单汉字可以通过
+                    codes[i + 1] = new CodeInstruction(OpCodes.Ldc_I4_0);
+                    break;
+                }
+            }
+            return codes;
+        }
+    }
+
+    // Patch 4: 建造面板 Enter 确认搜索 — 允许单汉字通过 SubmitFilter 中的 text.Length < 2 门槛
+    [HarmonyPatch(typeof(BuildMenuWidget), "SubmitFilter")]
+    internal static class BuildMenuSubmitFilterPatch {
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) {
+            var codes = new List<CodeInstruction>(instructions);
+            var getLength = AccessTools.PropertyGetter(typeof(string), "Length");
+            for (int i = 0; i < codes.Count - 2; i++) {
+                if (codes[i].Calls(getLength) && codes[i + 1].opcode == OpCodes.Ldc_I4_2) {
+                    // text.Length < 2  →  text.Length < 1：只拦截空字符串
+                    codes[i + 1] = new CodeInstruction(OpCodes.Ldc_I4_1);
+                    break;
+                }
+            }
+            return codes;
         }
     }
 
