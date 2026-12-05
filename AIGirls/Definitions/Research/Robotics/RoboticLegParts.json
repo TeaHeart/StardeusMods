@@ -1,0 +1,23 @@
+{
+    "Id" : "Research/Robotics/RoboticLegParts",
+    "Tier" : 2,
+    "IsAbstract" : true,
+    "PreviewIcon" : "Obj/BodyParts/Robotic1",
+    "NameKey" : "research.robotics.roboticlegparts",
+    "Researchable" : {
+        "IsTreeNode" : true,
+        "Prerequisites" : [
+            "Research/Robotics/AssemblyHub"
+        ],
+        "DatoidCosts" : [
+            {
+                "TypeId" : "DatoidTech",
+                "StackSize" : 5
+            },
+            {
+                "TypeId" : "DatoidEnergy",
+                "StackSize" : 3
+            }
+        ]
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "SpeciesType" : "AIGirls",
+    "IsDefault" : true,
+    "Parts" : [
+        { "Slot" : "Body", "Part" : "Body/BodyAIGirls" },
+        { "Slot" : "Shoulder_L", "Part" : "Shoulder/ArmSocket" },
+        { "Slot" : "Shoulder_R", "Part" : "Shoulder/ArmSocket" },
+        { "Slot" : "Arm_L", "Part" : "Arm/ServoArm" },
+        { "Slot" : "Arm_R", "Part" : "Arm/ServoArm" },
+        { "Slot" : "Hand_L", "Part" : "Hand/Manipulator" },
+        { "Slot" : "Hand_R", "Part" : "Hand/Manipulator" },
+        { "Slot" : "Eye_L", "Part" : "Eye/MiniOptics" },
+        { "Slot" : "Eye_R", "Part" : "Eye/MiniOptics" },
+        { "Slot" : "Hip_L", "Part" : "Hip/LegSocket" },
+        { "Slot" : "Hip_R", "Part" : "Hip/LegSocket" },
+        { "Slot" : "Leg_L", "Part" : "Leg/ServoLeg" },
+        { "Slot" : "Leg_R", "Part" : "Leg/ServoLeg" },
+        { "Slot" : "Foot_L", "Part" : "Foot/ServoFoot" },
+        { "Slot" : "Foot_R", "Part" : "Foot/ServoFoot" },
+        { "Slot" : "Battery_1", "Part" : "Battery/MiniCell" },
+        { "Slot" : "Battery_2", "Part" : "Battery/MiniCell" },
+        { "Slot" : "Battery_3", "Part" : "Battery/MiniCell" },
+        { "Slot" : "Implant_2", "Part" : "Implant/ConversationModule" },
+        { "Slot" : "Implant", "Empty" : true },
+        { "Slot" : "Core", "Part" : "Core/MiniCore" }
+    ]
+}

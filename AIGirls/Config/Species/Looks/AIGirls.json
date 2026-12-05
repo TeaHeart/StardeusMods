@@ -1,0 +1,184 @@
+{
+    "SortOrderAdjustment": 6,
+    "BaseOffset": -0.6,
+    "BarOffset": { "x": 0, "y": -0.2 },
+    "PreviewScale": 1.1,
+
+    // surgery preview parameters
+    "BodyPreviewRot": "D",
+    "HeadPreviewRot": "D",
+    "BodyPreviewYShift": -0.25,
+    "BodyPreviewScaleMul": 0.65,
+    // end surgery preview parameters
+
+    "PreviewOffset": { "x": 0.0, "y": -0.3 },
+    "SelectOffset": { "x": 0, "y": 0.2 },
+    "SelectSize": { "x": 0.8, "y": 1.1 },
+    "CarryOffset": { "x": 0, "y": 0.7 },
+    "Walk": { "Lift": 0.03, "Sway": 4, "Step": 0.4, "Pivot": 0.28 },
+    "BubbleOffset": { "x": 0.5, "y": 0.8 },
+    "WeaponOffsets": [
+        { "x": -0.3, "y": -0.1 },
+        { "x": -0.2, "y": 0 },
+        { "x": 0.3, "y": 0.2 },
+        { "x": 0.2, "y": 0 }
+    ],
+    "CarriedObjSortOrders": [
+        "Shadow",
+        "Shadow",
+        "Shadow",
+        "Shadow"
+    ],
+    "CarryZOffsets": [
+        -0.5,
+        -0.5,
+        -0.5,
+        -0.5
+    ],
+    "BodyPartSlotViewOffsets" : {
+        // Components tab (Human head layout)
+        "Battery_1": { "x": 0, "y": 280 },
+        "Battery_2": { "x": -230, "y": 190 },
+        "Battery_3": { "x": 230, "y": 190 },
+        "Implant": { "x": 300, "y": 50 },
+        "Core": { "x": -300, "y": 50 },
+        "Eye_L": { "x": 310, "y": -115 },
+        "Eye_R": { "x": -310, "y": -115 },
+        "Implant_2": { "x": 0, "y": -294 },
+        // Body tab
+        "Body": { "x": 0, "y": -280 },
+        "Shoulder_L": { "x": 190, "y": 310 },
+        "Shoulder_R": { "x": -190, "y": 310 },
+        "Arm_L": { "x": 250, "y": 205 },
+        "Arm_R": { "x": -250, "y": 205 },
+        "Hand_L": { "x": 310, "y": 95 },
+        "Hand_R": { "x": -310, "y": 95},
+        "Hip_L": { "x": 310, "y": -20 },
+        "Hip_R": { "x": -310, "y": -20 },
+        "Leg_L": { "x": 250, "y": -140 },
+        "Leg_R": { "x": -250, "y": -140 },
+        "Foot_L": { "x": 200, "y": -250 },
+        "Foot_R": { "x": -200, "y": -250 }
+    },
+    "BodyPartSlotLines": {
+        // Components tab (Human head layout)
+        "Battery_1": [
+            { "x": 0, "y": 260 },
+            { "x": 0, "y": 80 }
+        ],
+        "Battery_2": [
+            { "x": -190, "y": 190 },
+            { "x": -120, "y": 190 },
+            { "x": 0, "y": 50 }
+        ],
+        "Battery_3": [
+            { "x": 190, "y": 190 },
+            { "x": 120, "y": 190 },
+            { "x": 43, "y": 66 }
+        ],
+        "Eye_L": [
+            { "x": 265, "y": -115 },
+            { "x": 200, "y": -115 },
+            { "x": 36, "y": -64 }
+        ],
+        "Eye_R": [
+            { "x": -265, "y": -115 },
+            { "x": -200, "y": -115 },
+            { "x": -36, "y": -64 }
+        ],
+        "Implant": [
+            { "x": 250, "y": 50 },
+            { "x": 170, "y": 50 },
+            { "x": 91, "y": 1 }
+        ],
+        "Core": [
+            { "x": -250, "y": 50 },
+            { "x": -170, "y": 50 },
+            { "x": -91, "y": 1 }
+        ],
+        "Implant_2": [
+            { "x": 0, "y": -265 },
+            { "x": 0, "y": -145 }
+        ],
+        // Body tab
+        "Body": [
+            { "x": 0, "y": -290 },
+            { "x": 0, "y": -86 }
+        ],
+        "Shoulder_R": [
+            { "x": -145, "y": 270 },
+            { "x": -145, "y": 183 },
+            { "x": -80, "y": 33 }
+        ],
+        "Shoulder_L": [
+            { "x": 145, "y": 270 },
+            { "x": 145, "y": 183 },
+            { "x": 80, "y": 33 }
+        ],
+        "Arm_R": [
+            { "x": -200, "y": 165 },
+            { "x": -200, "y": 105 },
+            { "x": -80, "y": -17 }
+        ],
+        "Arm_L": [
+            { "x": 200, "y": 165 },
+            { "x": 200, "y": 105 },
+            { "x": 80, "y": -17 }
+        ],
+        "Hand_R": [
+            { "x": -270, "y": 60 },
+            { "x": -206, "y": 60 },
+            { "x": -69, "y": -67 }
+        ],
+        "Hand_L": [
+            { "x": 270, "y": 60 },
+            { "x": 206, "y": 60 },
+            { "x": 69, "y": -67 }
+        ],
+        "Foot_L": [
+            { "x": 150, "y": -250 },
+            { "x": 150, "y": -220 },
+            { "x": 48, "y": -176 }
+        ],
+        "Leg_L": [
+            { "x": 200, "y": -170 },
+            { "x": 140, "y": -170 },
+            { "x": 54, "y": -148 }
+        ],
+        "Hip_L": [
+            { "x": 250, "y": -50 },
+            { "x": 190, "y": -50 },
+            { "x": 59, "y": -119 }
+        ],
+        "Hip_R": [
+            { "x": -250, "y": -50 },
+            { "x": -190, "y": -50 },
+            { "x": -59, "y": -119 }
+        ],
+        "Leg_R": [
+            { "x": -200, "y": -170 },
+            { "x": -140, "y": -170 },
+            { "x": -54, "y": -148 }
+        ],
+        "Foot_R": [
+            { "x": -150, "y": -250 },
+            { "x": -150, "y": -220 },
+            { "x": -48, "y": -176 }
+        ]
+    },
+    "PartDefs": [
+        {
+            "PartType": "Weapon",
+            "PositionFilter": "",
+            "Offset": { "x": 0, "y": 0 },
+            "Scale": 1.0
+        },
+        {
+            "PartType": "Body",
+            "PositionFilter": "",
+            "RenderSorted" : true,
+            "Offset": { "x": 0, "y": 0 },
+            "Scale": 1
+        }
+    ]
+}

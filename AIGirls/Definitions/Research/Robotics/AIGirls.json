@@ -1,0 +1,28 @@
+{
+    "Id" : "Research/Robotics/AIGirls",
+    "Tier" : 3,
+    "IsAbstract" : true,
+    "PreviewIcon" : "Icons/Color/PreviewAIGirls01",
+    "NameKey" : "beings.aigirls01",
+    "Researchable" : {
+        "IsTreeNode" : true,
+        "Prerequisites" : [
+            "Research/Robotics/PartsImproved",
+            "Research/Robotics/MachineLearning"
+        ],
+        "DatoidCosts" : [
+            {
+                "TypeId" : "DatoidSynthetic",
+                "StackSize" : 10
+            },
+            {
+                "TypeId" : "DatoidEnergy",
+                "StackSize" : 8
+            },
+            {
+                "TypeId" : "DatoidTechHigh",
+                "StackSize" : 12
+            }
+        ]
+    }
+}

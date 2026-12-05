@@ -1,0 +1,33 @@
+{
+    "Layer" : "FreeEntities",
+    "ParentId" : "Beings/BaseBeing",
+    "PreviewIcon" : "Icons/Color/PreviewAIGirls01",
+    "Researchable" : {
+        "Prerequisites" : [ "Research/Robotics/AIGirls" ]
+    },
+    "Components" : [
+        {
+            "Component" : "LightSource",
+            "Properties" : [
+                { "Key" : "Radius", "Float" : 7 },
+                { "Key" : "Color", "IntSet" : [ 94, 239, 118, 80 ] },
+                { "Key" : "PulsateColor", "IntSet" : [ 222, 247, 226, 96 ] },
+                { "Key" : "FrequencyRange", "Vector2" : { "x" : 1, "y" : 5 } },
+                { "Key" : "NeedsEnergy", "Bool" : false }
+            ]
+        },
+        {
+            "Component" : "BeingNameText",
+            "Properties" : [
+                { "Key" : "Offset", "Vector2" : { "x" : 0, "y" : -0.5 } }
+            ]
+        },
+        { "Component" : "BotDockable" },
+        {
+            "Component" : "Disposable",
+            "Properties" : [
+                { "Key" : "IsBiological", "Bool" : false }
+            ]
+        }
+    ]
+}
