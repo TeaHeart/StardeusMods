@@ -1,0 +1,6 @@
+{
+    "AttachedTo" : "Body",
+    "PartFlags" : [ "Internal", "Removable", "Optional" ],
+    "Size" : 0.05,
+    "IconId" : "Icons/Color/Microchip"
+}

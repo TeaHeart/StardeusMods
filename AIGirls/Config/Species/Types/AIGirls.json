@@ -101,6 +101,7 @@
     "BodyPartSlotTypes" : [
         "Body",
         "Core",
+        "AIGirlsModule",
         "Implant_2",
         "Implant",
         "Eye_L",

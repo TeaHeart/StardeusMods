@@ -22,6 +22,7 @@
         { "Slot" : "Battery_3", "Part" : "Battery/MiniCell" },
         { "Slot" : "Implant_2", "Part" : "Implant/ConversationModule" },
         { "Slot" : "Implant", "Empty" : true },
+        { "Slot" : "AIGirlsModule", "Empty" : true },
         { "Slot" : "Core", "Part" : "Core/MiniCore" }
     ]
 }

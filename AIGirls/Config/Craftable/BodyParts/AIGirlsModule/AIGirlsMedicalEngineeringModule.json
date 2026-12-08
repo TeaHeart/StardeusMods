@@ -1,0 +1,31 @@
+{
+    "Type": "Robotics3",
+    "ProductDefId": "Obj/Parts/AIGirlsModule/AIGirlsMedicalEngineeringModule",
+    "ProductionTimeHours": 120,
+    "EnergyCost": 25,
+    "IgnoreMarket": true,
+    "Ingredients": [
+        {
+            "TypeId": "OpticalFiber",
+            "StackSize": 4
+        },
+        {
+            "TypeId": "Microchip3",
+            "StackSize": 2
+        },
+        {
+            "TypeId": "PlatinumIngot",
+            "StackSize": 1
+        }
+    ],
+    "DisposableOutput": [
+        {
+            "TypeId": "OpticalFiber",
+            "StackSize": 2
+        },
+        {
+            "TypeId": "Microchip3",
+            "StackSize": 1
+        }
+    ]
+}

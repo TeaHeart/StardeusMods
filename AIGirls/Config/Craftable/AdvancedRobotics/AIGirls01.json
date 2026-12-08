@@ -9,6 +9,6 @@
         { "TypeId" : "CopperWire", "StackSize" : 10 }
     ],
     "ProductDefId": "Beings/AIGirls01",
-    "ProductionTimeHours": 1.0, // TODO: Set the final production time after testing.
+    "ProductionTimeHours": 720.0,
     "EnergyCost": 200
 }

@@ -1,0 +1,15 @@
+{
+    "SlotTypeId": "AIGirlsModule",
+    "Compatibility": "TargetSpecies",
+    "TargetSpecies": [
+        "AIGirls"
+    ],
+    "PartFlags": [
+        "NeverGenerate"
+    ],
+    "ResistanceBase": 6.0,
+    "Tier": 3,
+    "AddsAbilities": [
+        "Research"
+    ]
+}

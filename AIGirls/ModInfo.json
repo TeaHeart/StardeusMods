@@ -2,7 +2,7 @@
   "Id": "AIGirls",
   "SteamWorkshop": false,
   "Name": "AI Girls",
-  "Description": "Q版AI娘机器人",
-  "ModVersion": "1.0.0",
+  "Description": "Q版AI娘机器人，能安装升级模块和使用算力资源的人形机器人。",
+  "ModVersion": "1.1.0",
   "GameVersion": "0.15.0"
 }
