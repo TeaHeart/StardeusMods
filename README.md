@@ -9,6 +9,7 @@ AI 开发的 [Stardeus](https://store.steampowered.com/app/1380910/Stardeus/) �
 | [Chinese Search Fix](ChineseSearchFix/) | 1.0.1 | 修复搜索框无法用单个汉字检索的问题，支持建造面板与快速搜索 |
 | [Large Device Queue](LargeDeviceQueue/) | 1.0.0 | 将拆解机与营养提取机的队列容量从 5 提升到 100 |
 | [Storage Upgrade](StorageUpgrade/) | 1.0.0 | 添加研究树，可将兼容储物容器容量提升至 2x / 4x / 8x |
+| [AI Girls](AIGirls/) | 1.0.0 | 新增 Q 版 AI 娘机器人种族，可通过研究解锁制造 |
 
 ## 使用方法
 
