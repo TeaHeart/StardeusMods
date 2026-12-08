@@ -1,0 +1,117 @@
+using System;
+using System.Collections.Generic;
+using Game.Data;
+using Game.Systems;
+using Game.Systems.BodyParts;
+using Game.Systems.Creatures;
+using Game.Systems.Items;
+using Game.Utils;
+using HarmonyLib;
+
+namespace Game.Mods.AIGirls
+{
+    public sealed class AIGirlsBodyNamesSys : GameSystem
+    {
+        private const string SysId = "AIGirlsBodyNamesSys";
+        private const string HarmonyId = "Stardeus.AIGirls.BodyNames";
+        private Harmony harmony;
+
+        public override string Id => SysId;
+
+        [SelfInit]
+        private static void Register()
+        {
+            GameSystems.Register(SysId, () => new AIGirlsBodyNamesSys());
+        }
+
+        protected override void OnInitialize()
+        {
+            harmony = new Harmony(HarmonyId);
+            harmony.PatchAll(typeof(AIGirlsBodyNamesSys).Assembly);
+        }
+
+        public override void Unload()
+        {
+            harmony?.UnpatchAll(HarmonyId);
+            harmony = null;
+        }
+    }
+
+    internal static class AIGirlsBodyNames
+    {
+        private const string SpeciesId = "AIGirls";
+        private const string SpriteRoot = "Beings/Bodies/AIGirls/";
+
+        // Keep the sprite IDs in sync with BODY_ORDER in .vscode/Qstyle/split_views.py.
+        private static readonly Dictionary<string, string> Names = new(StringComparer.Ordinal)
+        {
+            ["[N]Body01"] = "Claude",
+            ["[N]Body02"] = "DeepSeek",
+            ["[N]Body03"] = "Doubao",
+            ["[N]Body04"] = "Gemini",
+            ["[N]Body05"] = "GLM",
+            ["[N]Body06"] = "Grok",
+            ["[N]Body07"] = "Kimi",
+            ["[N]Body08"] = "Qwen",
+        };
+
+        internal static bool IsAIGirls(BeingData data) => data?.Species?.Id == SpeciesId;
+
+        internal static bool TryAssign(BeingData data)
+        {
+            var mind = data.Mind;
+            if (mind == null || mind.Species?.Id != SpeciesId || mind.Name == null)
+            {
+                return false;
+            }
+            var spriteId = data.Looks?.Get(LookPartTypeDef.Body)?.SpriteId;
+            if (spriteId == null || !spriteId.StartsWith(SpriteRoot, StringComparison.Ordinal)
+                    || !Names.TryGetValue(spriteId.Substring(SpriteRoot.Length), out var nickname))
+            {
+                return false;
+            }
+
+            // Reset also drops the pending NameResult, so the unused random name isn't consumed.
+            mind.Name.Reset();
+            mind.Name.Nickname = nickname;
+            return true;
+        }
+    }
+
+    [HarmonyPatch(typeof(GenBeingData), nameof(GenBeingData.Generate))]
+    internal static class NameGeneratedAIGirls
+    {
+        private static void Prefix(BeingData data, out bool __state)
+        {
+            __state = AIGirlsBodyNames.IsAIGirls(data) && data.Mind == null;
+        }
+
+        private static void Postfix(BeingData data, GenBeingVars vars, bool __result, bool __state)
+        {
+            if (__state && __result && vars?.BodyWithoutParts != true && AIGirlsBodyNames.TryAssign(data))
+            {
+                data.Mind.Name.UpdateName();
+            }
+        }
+    }
+
+    [HarmonyPatch(typeof(BodyPartSlot), "InsertMind")]
+    internal static class NameNewAIGirlsCore
+    {
+        private static void Prefix(BodyPartSlot __instance, ObjData partData, out bool __state)
+        {
+            // InsertMind generates a new mind only if the installed core has none.
+            __state = AIGirlsBodyNames.IsAIGirls(__instance.Body.Owner) && partData.Mind == null;
+        }
+
+        private static void Postfix(BodyPartSlot __instance, bool __state)
+        {
+            if (!__state) { return; }
+            var data = __instance.Body.Owner;
+            if (AIGirlsBodyNames.TryAssign(data))
+            {
+                data.UI.AfterRename();
+            }
+        }
+    }
+}
