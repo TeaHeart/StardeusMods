@@ -13,15 +13,15 @@
         "DatoidCosts" : [
             {
                 "TypeId" : "DatoidSynthetic",
-                "StackSize" : 10
-            },
-            {
-                "TypeId" : "DatoidEnergy",
                 "StackSize" : 8
             },
             {
+                "TypeId" : "DatoidEnergy",
+                "StackSize" : 6
+            },
+            {
                 "TypeId" : "DatoidTechHigh",
-                "StackSize" : 12
+                "StackSize" : 10
             }
         ]
     }

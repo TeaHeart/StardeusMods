@@ -12,11 +12,11 @@
         "DatoidCosts" : [
             {
                 "TypeId" : "DatoidTech",
-                "StackSize" : 5
+                "StackSize" : 10
             },
             {
                 "TypeId" : "DatoidEnergy",
-                "StackSize" : 3
+                "StackSize" : 5
             }
         ]
     }
