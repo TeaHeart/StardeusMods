@@ -1,12 +1,12 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
-using Game.Data;
 using Game.Systems;
 using Game.Systems.BodyParts;
 using Game.Systems.Creatures;
 using Game.Systems.Items;
 using Game.Utils;
 using HarmonyLib;
+using KL.Randomness;
 
 namespace Game.Mods.AIGirls
 {
@@ -39,7 +39,7 @@ namespace Game.Mods.AIGirls
 
     internal static class AIGirlsBodyNames
     {
-        private const string SpeciesId = "AIGirls";
+        internal const string SpeciesId = "AIGirls";
         private const string SpriteRoot = "Beings/Bodies/AIGirls/";
 
         // Keep the sprite IDs in sync with BODY_ORDER in .vscode/Qstyle/split_views.py.
@@ -57,10 +57,10 @@ namespace Game.Mods.AIGirls
 
         internal static bool IsAIGirls(BeingData data) => data?.Species?.Id == SpeciesId;
 
-        internal static bool TryAssign(BeingData data)
+        internal static bool AssignName(BeingData data)
         {
             var mind = data.Mind;
-            if (mind == null || mind.Species?.Id != SpeciesId || mind.Name == null)
+            if (mind?.Species?.Id != SpeciesId || mind.Name == null)
             {
                 return false;
             }
@@ -86,9 +86,12 @@ namespace Game.Mods.AIGirls
             __state = AIGirlsBodyNames.IsAIGirls(data) && data.Mind == null;
         }
 
-        private static void Postfix(BeingData data, GenBeingVars vars, bool __result, bool __state)
+        private static void Postfix(BeingData data, GenBeingVars vars, Rng rng, bool __result, bool __state)
         {
-            if (__state && __result && vars?.BodyWithoutParts != true && AIGirlsBodyNames.TryAssign(data))
+            if (!__state || !__result || vars?.BodyWithoutParts == true) { return; }
+
+            AIGirlsModelTraits.RollForNewMind(data.Mind, rng);
+            if (AIGirlsBodyNames.AssignName(data))
             {
                 data.Mind.Name.UpdateName();
             }
@@ -106,9 +109,15 @@ namespace Game.Mods.AIGirls
 
         private static void Postfix(BodyPartSlot __instance, bool __state)
         {
-            if (!__state) { return; }
             var data = __instance.Body.Owner;
-            if (AIGirlsBodyNames.TryAssign(data))
+            if (__state)
+            {
+                AIGirlsModelTraits.RollForNewMind(data.Mind, Rng.Unseeded);
+            }
+            // A transferred mind brings its existing firmware into the new body without a new roll.
+            AIGirlsModelTraits.ApplyToSpawnedBeing(data);
+            data.UI?.ResetBio();
+            if (__state && AIGirlsBodyNames.AssignName(data))
             {
                 data.UI.AfterRename();
             }

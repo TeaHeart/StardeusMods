@@ -1,0 +1,15 @@
+{
+    "Id": "AigirlsPathOptimization",
+    "TypeId": "AigirlsFirmware",
+    "CompatibleSpecies": [ "AIGirls" ],
+    "Rarity": 1.0,
+    "AddsStatModifiers": [
+        {
+            "Component": "MoveSpeed",
+            "Properties": [
+                { "Key": "Value", "Float": 0.05 },
+                { "Key": "Type", "String": "AddsPercent" }
+            ]
+        }
+    ]
+}

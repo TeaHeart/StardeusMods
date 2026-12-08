@@ -1,0 +1,15 @@
+{
+    "Id": "AigirlsOpticalCalibration",
+    "TypeId": "AigirlsFirmware",
+    "CompatibleSpecies": [ "AIGirls" ],
+    "Rarity": 1.0,
+    "AddsStatModifiers": [
+        {
+            "Component": "Sight",
+            "Properties": [
+                { "Key": "Value", "Float": 0.05 },
+                { "Key": "Type", "String": "AddsPercent" }
+            ]
+        }
+    ]
+}

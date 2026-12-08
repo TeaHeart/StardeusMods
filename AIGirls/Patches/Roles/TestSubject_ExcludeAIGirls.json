@@ -1,0 +1,10 @@
+{
+    "target" : "Config/Roles/TestSubject.json",
+    "operations" : [
+        {
+            "op" : "add",
+            "path" : "/IncompatibleSpecies",
+            "value" : [ "AIGirls" ]
+        }
+    ]
+}
